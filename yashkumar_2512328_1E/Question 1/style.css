@@ -1,0 +1,36 @@
+.profilecard {
+    background-color: darksalmon;
+    border: solid 2px;
+    border-radius: 14px;
+    height: 60vh;
+    width: 16vw;
+    margin: 150px 0px 150px 500px;
+}
+.profile {
+    display: flex;
+    justify-content: center;
+    
+    padding-top: 2%;
+    margin-left: 25%;
+    margin-right: 25%;
+    
+    margin-top: 20;
+    border: solid;
+    border-radius: 50%;
+    overflow: hidden;
+}
+h5 {    
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+.icons{
+    display: flex;
+    justify-content:center;
+    cursor: pointer ;
+    padding: 50px;
+    }
+.icons:hover{
+    background-color: chartreuse;
+}

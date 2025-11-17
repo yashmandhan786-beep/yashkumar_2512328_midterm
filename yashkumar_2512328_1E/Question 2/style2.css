@@ -1,0 +1,34 @@
+body {
+    
+    box-sizing: border-box;
+    margin:0%;
+    padding: 0%;
+}
+h1{
+    margin-left:15px ;
+}
+.aside{
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    width: 19%;
+    height:90%;
+    border-radius: 14px;
+}
+li:hover{
+    cursor:pointer;
+    background-color: chartreuse;
+}
+#toggle:checked ~ .aside{
+    display: none;
+
+}
+#toggle{
+    display: none;
+}
+.open{
+    display: block;
+}
+.close {
+    display: none;
+}
